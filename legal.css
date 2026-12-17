@@ -1,0 +1,11 @@
+/* Pages de texte (confidentialité) : lisibles sur téléphone et sur le web, claires ou sombres selon l'appareil. */
+:root { color-scheme: light dark; --fond: #f6f8fb; --texte: #1a222c; --doux: #5b6775; --lien: #1668c7; }
+@media (prefers-color-scheme: dark) { :root { --fond: #10161d; --texte: #e8edf3; --doux: #9aa6b4; --lien: #6db3ff; } }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 1.25rem 1.1rem 3rem; }
+h1 { font-size: 1.5rem; line-height: 1.25; margin: .5rem 0; }
+h2 { font-size: 1.12rem; margin: 1.6rem 0 .4rem; }
+ul { padding-left: 1.2rem; }
+li { margin: .35rem 0; }
+a { color: var(--lien); }
+.date, .back { color: var(--doux); font-size: .9rem; }
